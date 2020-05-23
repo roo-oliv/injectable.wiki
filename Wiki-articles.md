@@ -1,2 +1,0 @@
-# Wiki articles
-* Why injectable?
